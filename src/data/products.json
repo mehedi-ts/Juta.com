@@ -1,0 +1,348 @@
+[
+    {
+        "id": 1,
+        "sku": "NK-270-001",
+        "name": "Nike Air Max 270",
+        "brand": "Nike",
+        "category": "Sneakers",
+        "description": "Lightweight sneakers with breathable mesh upper and Max Air cushioning for all-day comfort.",
+        "price": 120,
+        "discount": 0,
+        "discountPrice": 108,
+        "inStock": true,
+        "stockQuantity": 25,
+        "new": true,
+        "mostSelling": true,
+        "rating": 4.7,
+        "reviews": 128,
+        "feature": "Breathable mesh, Max Air heel unit",
+        "color": [
+            "Black",
+            "White",
+            "Red"
+        ],
+        "size": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "material": "Mesh & Synthetic",
+        "image": "https://i.ibb.co.com/4R4kMRgq/linda-xu-f-UEP0djb1h-A-unsplash.jpg",
+        "gallery": [
+            "https://i.ibb.co.com/Mk9dYHR4/ryan-plomp-76w-e-DO1u1-E-unsplash.jpg"
+        ],
+        "releaseDate": "2025-01-15",
+        "shipping": "Free",
+        "returnPolicy": "7 Days Easy Return",
+        "warranty": "6 Months Manufacturer Warranty"
+    },
+    {
+        "id": 2,
+        "sku": "AD-UB21-002",
+        "name": "Adidas Ultraboost 21",
+        "brand": "Adidas",
+        "category": "Running Shoes",
+        "description": "Premium running shoes with responsive Boost midsole and adaptive knit upper.",
+        "price": 150,
+        "discount": 0,
+        "discountPrice": 127.5,
+        "inStock": true,
+        "stockQuantity": 40,
+        "new": false,
+        "mostSelling": true,
+        "rating": 4.9,
+        "reviews": 230,
+        "feature": "Boost midsole, Stretchweb outsole",
+        "color": [
+            "Blue",
+            "Black",
+            "Grey"
+        ],
+        "size": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+        ],
+        "material": "Primeknit",
+        "image": "https://i.ibb.co.com/YTXJKKFS/felirbe-6z-O5-VKogo-ZE-unsplash.jpg",
+        "gallery": [
+            "https://i.ibb.co.com/0jpnCB5t/andres-jasso-Pqb-L-mxma-UE-unsplash.jpg"
+        ],
+        "releaseDate": "2024-12-20",
+        "shipping": "Free",
+        "returnPolicy": "14 Days Return",
+        "warranty": "1 Year Warranty"
+    },
+    {
+        "id": 3,
+        "sku": "PM-RSX-003",
+        "name": "Puma RS-X",
+        "brand": "Puma",
+        "category": "Lifestyle",
+        "description": "Chunky retro-inspired sneakers with bold colors and comfortable cushioning.",
+        "price": 110,
+        "discount": 5,
+        "discountPrice": 104.5,
+        "inStock": false,
+        "stockQuantity": 0,
+        "new": true,
+        "mostSelling": false,
+        "rating": 4.2,
+        "reviews": 98,
+        "feature": "Retro design, EVA midsole",
+        "color": [
+            "White",
+            "Green",
+            "Orange"
+        ],
+        "size": [
+            "7",
+            "8",
+            "9",
+            "10"
+        ],
+        "material": "Synthetic Leather",
+        "image": "https://i.ibb.co.com/WvHh666y/luis-felipe-lins-J2-w-AQDckus-unsplash.jpg",
+        "gallery": [
+            "https://i.ibb.co.com/WvHh666y/luis-felipe-lins-J2-w-AQDckus-unsplash.jpg"
+        ],
+        "releaseDate": "2025-02-01",
+        "shipping": "Paid",
+        "returnPolicy": "7 Days Return",
+        "warranty": "6 Months Warranty"
+    },
+    {
+        "id": 4,
+        "sku": "RB-CL-004",
+        "name": "Reebok Classic Leather",
+        "brand": "Reebok",
+        "category": "Casual",
+        "description": "Timeless leather sneakers perfect for everyday wear.",
+        "price": 90,
+        "discount": 20,
+        "discountPrice": 72,
+        "inStock": true,
+        "stockQuantity": 18,
+        "new": false,
+        "mostSelling": true,
+        "rating": 4.5,
+        "reviews": 150,
+        "feature": "Soft leather upper, EVA midsole",
+        "color": [
+            "White",
+            "Black"
+        ],
+        "size": [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+        ],
+        "material": "Leather",
+        "image": "https://i.ibb.co.com/fzzGRsF7/maksim-larin-ezdrvz-A1h-Zw-unsplash.jpg",
+        "gallery": [
+            "https://i.ibb.co.com/fzzGRsF7/maksim-larin-ezdrvz-A1h-Zw-unsplash.jpg"
+        ],
+        "releaseDate": "2024-11-10",
+        "shipping": "Free",
+        "returnPolicy": "30 Days Return",
+        "warranty": "1 Year Warranty"
+    },
+    {
+        "id": 5,
+        "sku": "NB-574-005",
+        "name": "New Balance 574",
+        "brand": "New Balance",
+        "category": "Sneakers",
+        "description": "Classic suede and mesh sneakers with durable comfort.",
+        "price": 85,
+        "discount": 12,
+        "discountPrice": 74.8,
+        "inStock": true,
+        "stockQuantity": 30,
+        "new": true,
+        "mostSelling": false,
+        "rating": 4.3,
+        "reviews": 89,
+        "feature": "Suede & mesh mix, ENCAP midsole",
+        "color": [
+            "Grey",
+            "Blue"
+        ],
+        "size": [
+            "7",
+            "8",
+            "9",
+            "10"
+        ],
+        "material": "Suede & Mesh",
+        "image": "https://i.ibb.co.com/HwqnxMv/anubhav-arora-g1vk-Bef2-Xk-unsplash.jpg",
+        "gallery": [
+            "https://i.ibb.co.com/HwqnxMv/anubhav-arora-g1vk-Bef2-Xk-unsplash.jpg"
+        ],
+        "releaseDate": "2025-01-05",
+        "shipping": "Free",
+        "returnPolicy": "15 Days Return",
+        "warranty": "6 Months Warranty"
+    },
+    {
+        "id": 6,
+        "sku": "CV-CT-006",
+        "name": "Converse Chuck Taylor",
+        "brand": "Converse",
+        "category": "Casual",
+        "description": "Iconic canvas high-top sneakers loved for generations.",
+        "price": 60,
+        "discount": 8,
+        "discountPrice": 55.2,
+        "inStock": true,
+        "stockQuantity": 50,
+        "new": false,
+        "mostSelling": true,
+        "rating": 4.8,
+        "reviews": 300,
+        "feature": "Canvas upper, Rubber sole",
+        "color": [
+            "White",
+            "Black",
+            "Red"
+        ],
+        "size": [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "material": "Canvas",
+        "image": "https://i.ibb.co.com/pm2g5GQ/alexander-rotker-l8p1a-WZq-Hv-E-unsplash.jpg",
+        "gallery": [
+            "https://i.ibb.co.com/pm2g5GQ/alexander-rotker-l8p1a-WZq-Hv-E-unsplash.jpg"
+        ],
+        "releaseDate": "2024-10-18",
+        "shipping": "Free",
+        "returnPolicy": "30 Days Return",
+        "warranty": "No Warranty"
+    },
+    {
+        "id": 7,
+        "sku": "VN-OS-007",
+        "name": "Vans Old Skool",
+        "brand": "Vans",
+        "category": "Skate Shoes",
+        "description": "Durable suede and canvas skate shoes with iconic side stripe.",
+        "price": 70,
+        "discount": 18,
+        "discountPrice": 57.4,
+        "inStock": false,
+        "stockQuantity": 0,
+        "new": true,
+        "mostSelling": true,
+        "rating": 4.6,
+        "reviews": 140,
+        "feature": "Suede & canvas, Waffle outsole",
+        "color": [
+            "Black",
+            "White"
+        ],
+        "size": [
+            "7",
+            "8",
+            "9",
+            "10"
+        ],
+        "material": "Suede & Canvas",
+        "image": "https://i.ibb.co.com/84tRSHxX/hipkicks-Ldh-Tor-I9-T-o-unsplash.jpg",
+        "gallery": [
+            "https://i.ibb.co.com/twy56zyK/irene-kredenets-dw-Ki-Hoqqxk8-unsplash.jpg"
+        ],
+        "releaseDate": "2025-01-25",
+        "shipping": "Paid",
+        "returnPolicy": "7 Days Return",
+        "warranty": "6 Months Warranty"
+    },
+    {
+        "id": 8,
+        "sku": "JR-RETRO1-008",
+        "name": "Jordan 1 Retro High",
+        "brand": "Jordan",
+        "category": "Basketball",
+        "description": "Premium leather basketball shoes with classic Air Jordan design.",
+        "price": 170,
+        "discount": 25,
+        "discountPrice": 127.5,
+        "inStock": true,
+        "stockQuantity": 12,
+        "new": false,
+        "mostSelling": true,
+        "rating": 5.0,
+        "reviews": 450,
+        "feature": "Premium leather, Air cushioning",
+        "color": [
+            "Red",
+            "Black",
+            "White"
+        ],
+        "size": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "material": "Leather",
+        "image": "https://i.ibb.co.com/MDbGYhXx/domino-studio-164-6w-VEHf-I-unsplash.jpg",
+        "gallery": [
+            "https://i.ibb.co.com/MDbGYhXx/domino-studio-164-6w-VEHf-I-unsplash.jpg"
+        ],
+        "releaseDate": "2024-09-15",
+        "shipping": "Free",
+        "returnPolicy": "30 Days Return",
+        "warranty": "1 Year Warranty"
+    },
+    {
+        "id": 9,
+        "sku": "AS-GK28-009",
+        "name": "Asics Gel-Kayano 28",
+        "brand": "Asics",
+        "category": "Running",
+        "description": "Stability running shoes with gel cushioning and engineered mesh.",
+        "price": 130,
+        "discount": 10,
+        "discountPrice": 117,
+        "inStock": true,
+        "stockQuantity": 20,
+        "new": true,
+        "mostSelling": false,
+        "rating": 4.4,
+        "reviews": 95,
+        "feature": "Gel cushioning, Stability support",
+        "color": [
+            "Blue",
+            "Black"
+        ],
+        "size": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "material": "Mesh",
+        "image": "https://i.ibb.co.com/TFjNjFy/the-dk-photography-NUo-PWImmj-CU-unsplash.jpg",
+        "gallery": [
+            "https://i.ibb.co.com/TFjNjFy/the-dk-photography-NUo-PWImmj-CU-unsplash.jpg"
+        ],
+        "releaseDate": "2025-02-10",
+        "shipping": "Free",
+        "returnPolicy": "14 Days Return",
+        "warranty": "1 Year Warranty"
+    }
+]
